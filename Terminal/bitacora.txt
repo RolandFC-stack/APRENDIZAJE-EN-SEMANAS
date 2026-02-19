@@ -1,0 +1,2 @@
+Aprendiemdo hoy a crear carpetas con llaves y usar el flag -p
+Meta cumplida, instalé sqlite3 y practiqué la navegación de rutas
